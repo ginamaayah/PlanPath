@@ -1,0 +1,41 @@
+{
+  "run": "unsloth",
+  "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "trainable_params": 18087936,
+  "total_params": 1729464320,
+  "trainable_percent": 1.046,
+  "peak_gpu_memory_gb": 4.85,
+  "train_time_s": 268.1,
+  "train_time_min": 4.5,
+  "adapter_size_mb": 69.0,
+  "best_val_loss": 0.3591,
+  "best_checkpoint": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/unsloth/checkpoint-144",
+  "steps": 144,
+  "train_examples": 766,
+  "val_examples": 85,
+  "max_length": 256,
+  "data": {
+    "train": {
+      "examples": 766,
+      "max_tokens": 143,
+      "p95_tokens": 125,
+      "truncated": 0,
+      "answer_tokens": 15222,
+      "all_tokens": 85505
+    },
+    "val": {
+      "examples": 85,
+      "max_tokens": 132,
+      "p95_tokens": 125,
+      "truncated": 0,
+      "answer_tokens": 1670,
+      "all_tokens": 9410
+    }
+  },
+  "gpu": "Tesla T4",
+  "adapter_dir": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/unsloth/best",
+  "smoke_test": false,
+  "method": "QLoRA with Unsloth (4-bit base)",
+  "unsloth_version": "2026.12.7",
+  "loaded_from": "HuggingFaceTB/SmolLM2-1.7B-Instruct"
+}

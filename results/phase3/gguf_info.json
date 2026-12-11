@@ -1,0 +1,15 @@
+{
+  "adapter": "lora",
+  "adapter_dir": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/lora/best",
+  "merged_dir": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/merged",
+  "merged_fp16_size_mb": 3264.2,
+  "merge_check_same": 29,
+  "merge_check_total": 30,
+  "gguf_f16": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/gguf/planpath-f16.gguf",
+  "gguf_f16_size_mb": 3266.1,
+  "gguf_q4": "/content/drive/MyDrive/PlanPath/checkpoints/phase3/gguf/planpath-Q4_K_M.gguf",
+  "gguf_q4_size_mb": 1006.7,
+  "quantization": "Q4_K_M",
+  "converter": "llama.cpp convert_hf_to_gguf.py + llama-quantize",
+  "hub_url": "https://huggingface.co/llm-course-planpath/planpath-gguf"
+}

@@ -1,0 +1,13 @@
+{
+  "backend": "transformers",
+  "device": "cuda",
+  "gpu": "Tesla T4",
+  "torch": "2.14.1+cu130",
+  "base_model": "HuggingFaceTB/SmolLM2-1.7B-Instruct",
+  "mode": "zero",
+  "questions": 30,
+  "decoding": "greedy (temperature 0)",
+  "max_new_tokens": 64,
+  "tokens_per_s_overall": 9.68,
+  "avg_latency_s": 1.826
+}

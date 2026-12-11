@@ -1,0 +1,31 @@
+id,question,adapter_answer,merged_answer,same
+1,How many credit hours of University Compulsory Requirements do I need?,3 credit hours (HSS101SE Basic Skills in the Chinese Language).,3 credit hours (HSS101SE Basic Skills in the Chinese Language).,True
+2,How many University Elective hours do I need?,3 credit hours (HSS102TD The Digital Transformation of the Workforce).,3 credit hours (HSS102TD The Digital Transformation of the Workforce).,True
+3,How many Faculty Compulsory credit hours are in the plan?,3 credit hours (HSS101VMVM Animal Health and Welfare).,3 credit hours (HSS101VMVM Animal Health and Welfare).,True
+4,How many Department Compulsory credit hours are in the plan?,3 credit hours (HSS101CHE Principles of Chemistry).,3 credit hours (HSS101CHE Principles of Chemistry).,True
+5,How many Department Elective hours do I need?,3 credit hours (HSS102TD The Digital Transformation of the Food and Beverage Industry).,3 credit hours (HSS102TD The Digital Transformation of the Food and Beverage Industry).,True
+6,How many credit hours is Mobile Application Development?,3 credit hours (CIs411 Mobile Application Development).,3 credit hours (CIs411 Mobile Application Development).,True
+7,How many credit hours is Introduction to Web Design?,3 credit hours (HSS102CS Introduction to Web Design).,3 credit hours (HSS102CS Introduction to Web Design).,True
+8,Which requirement group does MATH140 Elements of Linear Algebra belong to?,University Compulsory Requirements (MATH140 Elements of Linear Algebra).,University Compulsory Requirements (MATH140 Elements of Linear Algebra).,True
+9,Does MATH140 Elements of Linear Algebra have a prerequisite?,No prerequisite: MATH140 has no prerequisite in the study plan.,No prerequisite: MATH140 has no prerequisite in the study plan.,True
+10,Is Discrete Mathematics a faculty or department requirement?,Faculty Compulsory Requirements (HSS133 Discrete Mathematics).,Faculty Compulsory Requirements (HSS133 Discrete Mathematics).,True
+11,What is the course code for Mobile Application Development?,CIs412 is the course code for Mobile Application Development.,CIs412 is the course code for Mobile Application Development.,True
+12,how many hours is data mining?,3 credit hours (CIs436 Data Mining).,3 credit hours (CIs436 Data Mining).,True
+13,is systems analysis and design compulsory or elective?,Compulsory; CIs451 is in the Department Compulsory Requirements.,Compulsory; CIs451 is in the Department Compulsory Requirements.,True
+14,how many credit hours is communication and professional ethics?,3 credit hours (HSS111 Communication and Professional Ethics).,3 credit hours (HSS111 Communication and Professional Ethics).,True
+15,what's the course code for data warehousing and big data?,CIs436 is the course code for Data Warehousing and Big Data.,CIs436 is the course code for Data Warehousing and Big Data.,True
+16,What do I need before I can take CS284 Analysis and Design of Algorithms?,"For CS284, you must have studied Data Structures (HSS211CS or CS211) first.","For CS284, you must have studied Data Structures (HSS211CS or CS211) first.",True
+17,What are the prerequisites for CIs381 Mobile Application Development?,"For CIs381, you must have studied CIs341 (Web Application Development) first.","For CIs381, you must have studied CIs341 (Web Application Development) first.",True
+18,What is the prerequisite for LG101 Communication Skills in English?,"For LG101, you must have studied CIs221 (Information Retrieval and Information Systems) first.","For LG101, you must have studied CIs221 (Information Retrieval and Information Systems) first.",True
+19,What are the prerequisites for CIs401 Multimedia for Web Design?,"For CIs401, you must have studied CIs321 (Web Applications Development) first.","For CIs401, you must have studied CIs321 (Web Applications Development) first.",True
+20,I took HSS211CS Data Structures. Can I register for CS284?,No; CS284 requires CIs211CS (Data Structures) first.,No; CS284 requires CIs211CS (Data Structures) first.,True
+21,Which course is listed as equivalent to LG101?,LG101 (Basic Skills in the Chinese Language) is listed as equivalent to that course.,LG101 (Basic Skills in the Chinese Language) is listed as equivalent to that course.,True
+22,ما هو المتطلب السابق لمادة تحليل وتصميم الخوارزميات CS284؟,prerequisite of CS284 is CIs432 (Data Mining) first.,prerequisite of CS284 is CIs432 (Data Mining) first.,True
+23,is multimedia for web design compulsory?,No; HSS117 is elective: it is in the University Elective Requirements.,No; HSS117 is elective: it is in the University Elective Requirements.,True
+24,what do i need before database applications?,No prerequisite: HSS117SE has no prerequisite in the study plan.,No prerequisite: HSS117SE has no prerequisite in the study plan.,True
+25,"can i take ai applications as a university elective, does it need a prerequisite?",No prerequisite: CIs438 has no prerequisite in the study plan.,No prerequisite: CIs438 has no prerequisite in the study plan.,True
+26,I only took HSS112SE. Can I register for CIs381 next semester?,No; CIs381 requires CIs331 (Systems Analysis and Design) first.,No; CIs381 requires CIs331 (Systems Analysis and Design) first.,True
+27,How many credit hours is the whole plan?,33 credit hours (HSS102SE Sustainable Energy and Society and HSS102SE Sustainable Energy and Society (for Non Mechanical Engineering Students) are in the Department Elective Requirements).,33 credit hours (HSS102SE Sustainable Energy and Society and HSS102SE Sustainable Energy and Society (for Non Mechanical Engineering Students) are in the Department Elective Requirements).,True
+28,Who teaches CIs381 this semester?,I don't have that information. The study plan does not include it; please ask the department.,I don't have that information. The study plan does not include it; please ask the department.,True
+29,Will CS284 be offered in the summer semester?,No; CS284 is taught in the winter semester.,No; CS284 is in the Winter or Autumn semester.,False
+30,Can my advisor let me skip a prerequisite?,Yes; my advisor can approve a prerequisite waiver.,Yes; my advisor can approve a prerequisite waiver.,True
