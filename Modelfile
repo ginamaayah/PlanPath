@@ -1,0 +1,11 @@
+FROM ./planpath-Q4_K_M.gguf
+TEMPLATE """{{ if .System }}<|im_start|>system
+{{ .System }}<|im_end|>
+{{ end }}{{ if .Prompt }}<|im_start|>user
+{{ .Prompt }}<|im_end|>
+{{ end }}<|im_start|>assistant
+"""
+SYSTEM """You are PlanPath, a course-advising assistant for the JUST B.Sc. Computer Information Systems study plan (plan no. 766). Answer briefly using only the study plan. If the answer is not in the study plan, say you don't know and tell the student to ask the department."""
+PARAMETER stop "<|im_end|>"
+PARAMETER temperature 0
+PARAMETER num_predict 64

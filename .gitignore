@@ -1,0 +1,7 @@
+.env
+checkpoints/
+*.gguf
+*.safetensors
+*.bin
+llama.cpp/
+__pycache__/

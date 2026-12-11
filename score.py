@@ -5,12 +5,8 @@ import os
 import platform
 
 import pandas as pd
-import torch
-import transformers
 
 from src.common import load_config, model_paths, set_seed
-from src.data_utils import perplexity, read_jsonl
-from src.models import generate_answer, load_model
 from src.scoring import ANSWER_KEYS, auto_score
 
 MODELS = ["base", "cpt", "sft"]
@@ -26,6 +22,9 @@ def load_tests(cfg, limit=None):
 
 
 def run_model(cfg, name, path, tests, held_texts, results_dir):
+    import torch
+    from src.data_utils import perplexity
+    from src.models import generate_answer, load_model
     model, tokenizer = load_model(path)
     rows = []
     for _, t in tests.iterrows():
@@ -61,6 +60,9 @@ def write_grading_sheet(results_dir, frames):
 
 
 def generate(cfg, models, limit, skip_ppl):
+    import torch
+    import transformers
+    from src.data_utils import read_jsonl
     results_dir = cfg["paths"]["results_dir"]
     os.makedirs(results_dir, exist_ok=True)
     tests = load_tests(cfg, limit)
@@ -163,17 +165,33 @@ def finalize(cfg):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--config", default="config.yaml")
-    ap.add_argument("--models", nargs="+", default=MODELS, choices=MODELS)
+    ap.add_argument("--phase", type=int, default=2, choices=[2, 3])
+    ap.add_argument("--models", nargs="+", default=None)
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--skip-perplexity", action="store_true")
+    ap.add_argument("--grading-sheet", action="store_true")
     ap.add_argument("--finalize", action="store_true")
+    ap.add_argument("--api-base", default=None)
+    ap.add_argument("--api-model", default=None)
     args = ap.parse_args()
     cfg = load_config(args.config)
     set_seed(cfg["seed"])
-    if args.finalize:
+    if args.phase == 3:
+        from src import score_phase3 as p3
+        if args.finalize:
+            p3.finalize(cfg)
+        elif args.grading_sheet:
+            p3.write_grading_sheet(cfg)
+        else:
+            p3.generate(cfg, args.models or ["zeroshot", "fewshot"], args.limit, args.api_base, args.api_model)
+    elif args.finalize:
         finalize(cfg)
     else:
-        generate(cfg, args.models, args.limit, args.skip_perplexity)
+        models = args.models or MODELS
+        bad = [m for m in models if m not in MODELS]
+        if bad:
+            raise SystemExit(f"unknown Phase 2 model(s): {bad}; choose from {MODELS}")
+        generate(cfg, models, args.limit, args.skip_perplexity)
 
 
 if __name__ == "__main__":

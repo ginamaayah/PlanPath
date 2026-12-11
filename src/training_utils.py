@@ -110,7 +110,8 @@ def plot_losses(rows, path, prefix):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
-    titles = {"cpt": "Continued pretraining", "sft": "Supervised fine-tuning"}
+    titles = {"cpt": "Continued pretraining", "sft": "Supervised fine-tuning", "lora": "LoRA (16-bit base)",
+              "qlora": "QLoRA (4-bit base)", "unsloth": "QLoRA with Unsloth"}
     fig, ax = plt.subplots(figsize=(6, 3.6))
     for split, style in (("train", "-"), ("validation", "o-")):
         pts = [(r["step"], r["loss"]) for r in rows if r["split"] == split]
