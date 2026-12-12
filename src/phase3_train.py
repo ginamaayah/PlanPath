@@ -123,6 +123,7 @@ def train_and_save(cfg, run, model, tokenizer, max_steps=None, push=False, extra
         f.write(model_card(cfg, run, cost))
     write_json(os.path.join(results, f"cost_{run}.json"), cost)
     write_json(os.path.join(results, f"cost_{run}.json"), cost)
+    write_json(os.path.join(results, f"cost_{run}.json"), cost)
     if push and not max_steps:
         org = p3["hf_org"] or os.environ.get("HF_ORG", "")
         if not org:
