@@ -1,0 +1,13 @@
+{
+  "backend": "OpenAI-compatible API",
+  "api_base": "http://localhost:11434/v1",
+  "api_model": "planpath",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "processor": "Intel64 Family 6 Model 142 Stepping 9, GenuineIntel",
+  "python": "3.13.13",
+  "questions": 30,
+  "decoding": "greedy (temperature 0)",
+  "max_new_tokens": 64,
+  "tokens_per_s_overall": 4.48,
+  "avg_latency_s": 4.059
+}
